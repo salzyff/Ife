@@ -1,0 +1,104 @@
+/* ============================================================
+   ILÉ — identity layer
+   Deep adire indigo, raffia and a quiet woven lattice.
+   ============================================================ */
+
+.announcement,
+.footer,
+.mobile-menu,
+.home-cta,
+.studio-cta,
+.product-quote {
+  background-color: var(--indigo-deep);
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(242, 236, 226, 0.1) 0 1px, transparent 1.6px),
+    linear-gradient(
+      45deg,
+      rgba(242, 236, 226, 0.028) 25%,
+      transparent 25% 75%,
+      rgba(242, 236, 226, 0.028) 75%
+    );
+  background-size: 24px 24px, 48px 48px;
+}
+
+.announcement {
+  border-bottom: 1px solid rgba(199, 164, 105, 0.32);
+}
+
+.announcement__star {
+  color: var(--raffia);
+}
+
+.preloader {
+  background-color: var(--bone);
+  background-image: radial-gradient(
+    circle at 50% 50%,
+    rgba(31, 44, 71, 0.06) 0 1px,
+    transparent 1.6px
+  );
+  background-size: 28px 28px;
+}
+
+.preloader__bar span {
+  background: var(--indigo);
+}
+
+.footer {
+  border-top: 1px solid rgba(199, 164, 105, 0.24);
+}
+
+/* A single woven thread, in raffia and indigo, closing the page */
+.footer::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(199, 164, 105, 0.6) 0 12px,
+    rgba(199, 164, 105, 0) 12px 13px,
+    rgba(242, 236, 226, 0.16) 13px 25px,
+    rgba(199, 164, 105, 0) 25px 26px
+  );
+}
+
+.newsletter {
+  background-color: var(--indigo-deep);
+}
+
+.footer__wordmark {
+  -webkit-text-stroke-color: rgba(199, 164, 105, 0.2);
+}
+
+.footer__socials a:hover {
+  background: var(--raffia);
+  border-color: var(--raffia);
+  color: var(--indigo-deep);
+}
+
+.footer__greeting {
+  margin-top: 16px;
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.2;
+  color: var(--raffia) !important;
+  letter-spacing: 0.01em;
+}
+
+.toast {
+  background-color: var(--indigo-deep);
+}
+
+/* Small woven diamond used as a section ornament */
+.adire-mark {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: var(--clay);
+  transform: rotate(45deg);
+}
+
+/* Warm the studio material swatches with a woven sheen */
+.material-card__swatch::after {
+  opacity: 0.45;
+}
